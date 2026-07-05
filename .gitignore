@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local vector store data
+chroma_db/
+
+# Local custom data folder (optional, but good to keep private or only push templates)
+# If you want to keep your data folder private, uncomment the line below:
+# data/
+
+# IDE configs
+.vscode/
+.idea/
+.gemini/
